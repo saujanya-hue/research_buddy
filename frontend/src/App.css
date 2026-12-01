@@ -1,0 +1,51 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+}
+
+.search-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 0.6rem;
+  font-size: 1rem;
+}
+
+.search-bar button {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.loading-note {
+  color: #666;
+  font-style: italic;
+}
+
+.error {
+  color: red;
+}
+
+.results section {
+  margin-top: 2rem;
+}
+
+.paper-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.results pre {
+  white-space: pre-wrap;
+  background: #f7f7f7;
+  padding: 1rem;
+  border-radius: 8px;
+}
